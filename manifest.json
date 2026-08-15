@@ -1,24 +1,679 @@
 {
-  "schemaVersion": 1,
-  "packId": "lumera",
-  "name": "Lumera",
-  "latestVersion": "1.0.0",
-  "installFolderName": "Lumera",
-  "launchExecutable": "Minecraft/LL.exe",
-  "gameDirectory": "Minecraft/game",
-  "fullPackage": {
-    "version": "1.0.0",
-    "url": "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-full-1.0.0.zip",
-    "sha256": "0bb749e12dc2786ef94f392d33e8bf9bda4ffb77b9120a13e2c693bcd396aed8"
-  },
-  "updates": [],
-  "preserve": [
-    "Minecraft/tl.properties",
-    "Minecraft/game/options.txt",
-    "Minecraft/game/servers.dat",
-    "Minecraft/game/saves",
-    "Minecraft/game/screenshots",
-    "Minecraft/game/logs",
-    "Minecraft/game/crash-reports"
-  ]
+    "schemaVersion":  1,
+    "packId":  "lumera",
+    "name":  "Lumera",
+    "latestVersion":  "1.0.1",
+    "installFolderName":  "Lumera",
+    "launchExecutable":  "Minecraft/LL.exe",
+    "gameDirectory":  "Minecraft/game",
+    "fullPackage":  {
+                        "version":  "1.0.0",
+                        "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-full-1.0.0.zip",
+                        "sha256":  "0bb749e12dc2786ef94f392d33e8bf9bda4ffb77b9120a13e2c693bcd396aed8"
+                    },
+    "preserve":  [
+                     "Minecraft/tl.properties",
+                     "Minecraft/game/options.txt",
+                     "Minecraft/game/servers.dat",
+                     "Minecraft/game/saves",
+                     "Minecraft/game/screenshots",
+                     "Minecraft/game/logs",
+                     "Minecraft/game/crash-reports"
+                 ],
+    "updates":  [
+                    {
+                        "from":  "1.0.0",
+                        "to":  "1.0.1",
+                        "version":  "1.0.1",
+                        "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.1/Lumera-update-1.0.0-to-1.0.1.zip",
+                        "sha256":  "1f0a55ad633c14992b0f315edd70ade3bea92c9e1ecfa327d100f748ec11fb6f"
+                    }
+                ],
+    "repairPackage":  {
+                          "version":  "1.0.1",
+                          "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.1/Lumera-repair-1.0.1.zip",
+                          "sha256":  "047a7b92a78b27ce3159cf6ad02702036983da52f5ae521f1781dfba50c27cd6"
+                      },
+    "requiredFiles":  [
+                          {
+                              "path":  "Minecraft/game/mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
+                              "sha256":  "51e6f6d52cb2523199ad36e5bc04802230f86904c35ac3dbf36e59c86b2c30d1",
+                              "size":  1095802
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/AdvancementPlaques-1.21.1-fabric-1.6.8.jar",
+                              "sha256":  "dda6cc159edd450d05b9ff15832747b951dacd068c601018c219bca833ce5bef",
+                              "size":  195505
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar",
+                              "sha256":  "7db6fc039872bf0b5743aab810e5b25a2c485bb1afe5adda6f4103ab4028f5be",
+                              "size":  52331
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/AmbientSounds_FABRIC_v6.2.3_mc1.21.1.jar",
+                              "sha256":  "f2b5cacc646a541658298f1371b7f8dae3dbe2dabbd54a7516f519e365602ac0",
+                              "size":  83839756
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/amendments-fabric-1.21-2.1.7.jar",
+                              "sha256":  "1db7750238c389c9f04f0266240c8795b9301b2455c27328d9ebbb4320ca890a",
+                              "size":  1146713
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/another_furniture-fabric-4.0.0.jar",
+                              "sha256":  "ab3c9b64633348cc88773ad36b0de32459a3e57e58113a861a356455be0c811c",
+                              "size":  2395632
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/appleskin-fabric-mc1.21-3.0.5.jar",
+                              "sha256":  "f34f3a31fab373cea14056a0288b600a9a19ff297144acb463157a8813dbfecc",
+                              "size":  1080794
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/architectury-13.0.11-fabric.jar",
+                              "sha256":  "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
+                              "size":  600921
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/artifacts-fabric-13.2.1.jar",
+                              "sha256":  "b6701cbc14b43e0c2d1b90b121c04ade492dd813502d856a49dbf01f00201b29",
+                              "size":  1430493
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/BadOptimizations-2.4.1-1.21.1.jar",
+                              "sha256":  "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
+                              "size":  283566
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/balm-fabric-1.21.1-21.0.64.jar",
+                              "sha256":  "c6006e224417a454fdd8746d4772ecaf14e409acdf4b91fd528d2fcd37e34ac6",
+                              "size":  806751
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/bbe-fabric-1.3.4-beta.3+mc1.21.1.jar",
+                              "sha256":  "0614b86e573776c94ddb29b2b0bd4292a5a23f7172f833946a7f819f9ee44b47",
+                              "size":  178974
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/betterarcheology-fabric-1.21.1-1.3.6.jar",
+                              "sha256":  "7118af8c9fe6f95eed5515c376aa7a893a829dceeaf6519897d7340ed800ba37",
+                              "size":  3081493
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
+                              "sha256":  "e0e4bb25fbe23b16b7574474ee9fde5cdc9757d05885bc43978f4ea5e8e258ad",
+                              "size":  1810710
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/BetterGrassify-1.6.1+fabric.1.21.1.jar",
+                              "sha256":  "137ae9a086af690bb4d438429d23a4d97422c1c31c5c9567959e9b0b2fac9bf0",
+                              "size":  154044
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/blur-fabric-6.3.1+1.21.1.jar",
+                              "sha256":  "1a7a318a8af3d7aeb6a60824c0d328490de4277302b39ee206a4df53d2ed99a6",
+                              "size":  208104
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/bountiful-fabric-8.0.0-beta.2.jar",
+                              "sha256":  "1a57739485522babce2590149b78e7676e4efc0d44608b65c0f6672c9ec4f342",
+                              "size":  739372
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/brb-1.10.0-rc5+1.21.jar",
+                              "sha256":  "7ddc4761bf5ca59c34703d9586e6edaf6c7a7a3939ed7cdb6c103ab9fec6707b",
+                              "size":  1213168
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/c2me-fabric-mc1.21.1-0.3.0+alpha.0.364.jar",
+                              "sha256":  "ff1c39f9b8fac6a21628e38265ef0ffbb64e2dc89215fa4dc66908d150510401",
+                              "size":  4687748
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/CameraOverhaul-v2.1.1-fabric+mc[1.21-1.21.2].jar",
+                              "sha256":  "a8a82ccb209537522e5dde2cbf644fc29bd3808b4dec5f310c794da9bb3ba96c",
+                              "size":  140021
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/cardinal-components-api-6.1.3.jar",
+                              "sha256":  "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2",
+                              "size":  229645
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/chat_heads-0.13.3-fabric-1.21.jar",
+                              "sha256":  "d45420c551e2ec3b1084aafdd4221b9f935e48e1e1339f410645220136d985b4",
+                              "size":  73164
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Chunky-Fabric-1.4.23.jar",
+                              "sha256":  "3412b170247dde7351e0945d857e713bedf6fae05ab300aa74d06ffbde0ca07e",
+                              "size":  342979
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/cloth-config-15.0.140-fabric.jar",
+                              "sha256":  "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+                              "size":  1157166
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/continuity-3.0.0+1.21.jar",
+                              "sha256":  "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
+                              "size":  1014044
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar",
+                              "sha256":  "053467535d419cef7fa546fdd509b633bd21bc4e0e9e95a49e9ea336514bef2d",
+                              "size":  3493082
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/CreativeCore_FABRIC_v2.13.39_mc1.21.1.jar",
+                              "sha256":  "a0813d3b342fae016eaad9b11a3f153efba01a2caa1221033adb865c49140f70",
+                              "size":  1247692
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/cristellib-fabric-1.21.1-3.1.7.jar",
+                              "sha256":  "1f2f7ade5e7d2d159698bd3157f6729012747e24db498e0dde113cbafe23cf59",
+                              "size":  584853
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/crittersandcompanions-fabric-1.21.1-2.4.0.jar",
+                              "sha256":  "de70d8fc3fa0a18877d27e3f720ee9d175d01d4c60423a7d4300a966ede20423",
+                              "size":  4391932
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/dark-loading-screen-1.6.14.jar",
+                              "sha256":  "dd8a1850675a185d013fac3afa0675a6422e5d8f89c0e421d83e23ca9b1c0b76",
+                              "size":  51871
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Debugify-1.21.1+1.0.jar",
+                              "sha256":  "e61e83875190150337a2366d9374f04865654de7bdf83e6ab29d9915899f8d7a",
+                              "size":  292202
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/defaultoptions-fabric-1.21.1-21.1.7.jar",
+                              "sha256":  "8fff8fad699028a6578c61df3d1690d6fb5abbdc9a7c436e94cc9f51138be790",
+                              "size":  105044
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Drip Sounds-0.5.1+1.21.5-Fabric.jar",
+                              "sha256":  "14571a95c331da474a8dd1d2eb1ae6749d1db53f47a1bdd71e233b054fc8d2fb",
+                              "size":  57568
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/dynamiccrosshair-9.11+1.21.1-fabric.jar",
+                              "sha256":  "92386a8f9d8dd12feae33dc2fbd1f938f8be70d435b67744d5d9265a74c9c37d",
+                              "size":  512191
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/eating-animation-1.21+1.9.72.jar",
+                              "sha256":  "0290d5c286dc10bf5d402ed7a28f17af5a06973d6a69ae73c6dcaceae79e5456",
+                              "size":  1060520
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/eldritch-mobs-1.16.4.jar",
+                              "sha256":  "29b0fbde67097be4aae21215c429dc160060c05f203f3ee704946179780a938f",
+                              "size":  839638
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/entity_model_features-3.2.4-1.21-fabric.jar",
+                              "sha256":  "3c3f800b4bf911a158435c36dac0cf4176bec36d837c0696fdfae39d7ec5f976",
+                              "size":  565280
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/entity_texture_features_1.21-fabric-7.1.jar",
+                              "sha256":  "d1b54ad6fd34eaf7187fb62556f2c5cacdc2ea3023a6217e3b2d823285aea148",
+                              "size":  745421
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/entityculling-fabric-1.10.5-mc1.21.1.jar",
+                              "sha256":  "cfb5491f5ed9609784cf3d6a926bef046ca80cb74c7856e6134335d7d0ce839e",
+                              "size":  1595131
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/fabric-api-0.116.15+1.21.1.jar",
+                              "sha256":  "a61a10f730ab8aa45ff42486ee65699e6e51c28a0c168deb161e7d4029473aa3",
+                              "size":  2452718
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/fabric-language-kotlin-1.13.13+kotlin.2.4.10.jar",
+                              "sha256":  "34ccdacf13bb9351fe43ce61912c2e09b72364e43e787d36ba3d2d04dec75a52",
+                              "size":  8076363
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/fallingleaves-1.17.1+1.21.1.jar",
+                              "sha256":  "67e2071d6c25e2638573e6ee91a146b77e38d77edddbb26f45006ab878ebca77",
+                              "size":  170056
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/fancymenu_fabric_3.9.9_MC_1.21.1.jar",
+                              "sha256":  "08e2fdcd7f4d9ab87e6c8c8f595dd23dd67ef01565ba278ddb37ab5cc7f2944d",
+                              "size":  26257186
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/FarmersDelight-1.21.1-3.3.3+refabricated.jar",
+                              "sha256":  "e32f66a8a5cafafbd6b3ff5ac90fb0d0eb3378e0e216381ab067e149c45a087e",
+                              "size":  3240212
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/ferritecore-7.0.3-fabric.jar",
+                              "sha256":  "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+                              "size":  123450
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/friendsandfoes-fabric-4.0.27+mc1.21.1.jar",
+                              "sha256":  "e7c98326c93c9e4260233a04b68e86f07d03265f62a34b7f7e961e99f3d7ce80",
+                              "size":  5106125
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/fzzy_config-0.7.6+1.21.jar",
+                              "sha256":  "323dc065cc3aaeb7f908be7e5d31070a25d4188b433ed770a79700ef8f5e8f7d",
+                              "size":  2365335
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/geckolib-fabric-1.21.1-4.9.2.jar",
+                              "sha256":  "eac4cf55e1cb99b22cb91ea87c774d2a670c1711a80f4aff50e6ad56b6c58e7e",
+                              "size":  660416
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/GrassOverhaul-MC1.21-Fabric-1.0.0.jar",
+                              "sha256":  "cd0ab0c07d0aff903ac4bde71e932b99525ea5578c5c039485a12f9507b2a6da",
+                              "size":  111726
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/guardvillagers-2.1.2-1.21.1.jar",
+                              "sha256":  "b7a2683564635186a37c1ab6def07cecab7505bd054357d0aa9bbc8f889345c8",
+                              "size":  305638
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Highlighter-1.21-fabric-1.1.11.jar",
+                              "sha256":  "e7e1d43e52da7b695907632785675d9aa21c2726b3ade7a51721e4b0e16f67b1",
+                              "size":  30687
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Iceberg-1.21.1-fabric-1.3.2.jar",
+                              "sha256":  "9214790af6fb75c19ef6b95e0e47999addf018e8c7a1630a5118c4252e6d8d36",
+                              "size":  413302
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/ImmediatelyFast-Fabric-1.6.11+1.21.1.jar",
+                              "sha256":  "05a5f3c716ae631af3cc925c8144894368c632156f2d581dd8295cc223ea2f6d",
+                              "size":  336763
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/immersive_melodies-fabric-0.7.0+1.21.1.jar",
+                              "sha256":  "59befea98e1ee1652c276ed08a1ecbb9711bbee155a1a5409d2091ffb80e52d8",
+                              "size":  5545097
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/ImmersiveUI-FABRIC-0.3.3+1.21.1.jar",
+                              "sha256":  "2d6c41126529f45e968813e50ea9a61a6b47c2976a7cd754fb5f5e400afcd582",
+                              "size":  211187
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/InventoryParticles-3.0.0+1.21.1+fabric.jar",
+                              "sha256":  "02847950d7121194f4d027df199160bfdc31367f0293ddf482c7766d2054cb02",
+                              "size":  1730746
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+                              "sha256":  "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+                              "size":  2791343
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/kambrik-fabric-8.0.0-beta.2.jar",
+                              "sha256":  "2a9acf610fed31b4a766ea746d7a5c0bf579632bedde3846108e00bc3bcc8c5b",
+                              "size":  457787
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+                              "sha256":  "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+                              "size":  786695
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/krypton-0.2.8.jar",
+                              "sha256":  "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe",
+                              "size":  161045
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lambdynamiclights-4.8.8+1.21.1.jar",
+                              "sha256":  "5c41d55ad9306f8d0a8c1b0174d71a3e333026b08adb6883653cd91ab6c5bea0",
+                              "size":  2017417
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lavender-0.1.15+1.21.jar",
+                              "sha256":  "ad46db048ef9241bf00281ceaf52699c5733b00b9d36bdb7a2ab6274fe9fac4a",
+                              "size":  539500
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/libIPN-fabric-1.21.1-6.6.3.jar",
+                              "sha256":  "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e",
+                              "size":  636114
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+                              "sha256":  "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+                              "size":  797454
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lithostitched-1.7.13-fabric-21.1.jar",
+                              "sha256":  "206c086604bcfea5b2862e90069470352cbf4b4d7088b55cdfa8f3452bedc270",
+                              "size":  827470
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Longwings-v0.9.5-1.21.1-Fabric.jar",
+                              "sha256":  "2f85ebace640f2bea79768ddc91d7debd7323250676e9c5e747d8b52fb9a7633",
+                              "size":  1933938
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lootr-fabric-1.21.1-1.11.36.115.jar",
+                              "sha256":  "dec124fc389d971e0da0b31a90dd005a05501042001db9c4fb2e0dc3889b66b2",
+                              "size":  1012759
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/lush-fabric-2.2+mc1.21.jar",
+                              "sha256":  "ee5ef3b8b205dc65b0e94f0605fbfc7988905c0797c8b70e83cbf32e92c0cd1f",
+                              "size":  46228
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/make_bubbles_pop-0.3.0-fabric-mc1.19.4-1.21.jar",
+                              "sha256":  "42daaf9bf8070827cf03deb492a312cac6a3f002f4a4736d9a4c956726a8ced1",
+                              "size":  27579
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/mcw-lights-1.1.5-mc1.21.1fabric.jar",
+                              "sha256":  "a5743a24da303ec6ef259dc3d53e4f0eb2bfccbb3ecc3f223dbeb1714e457f32",
+                              "size":  514085
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/melody_fabric_1.0.10_MC_1.21.jar",
+                              "sha256":  "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+                              "size":  188035
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/midnightlib-fabric-1.9.3+1.21.1.jar",
+                              "sha256":  "ec05a4c29789cc7fd44489eecc368bc3993b95182f2028cefbed705804a27433",
+                              "size":  58781
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/modelfix-1.21-1.6-fabric.jar",
+                              "sha256":  "53a0701f3583e2b794825858d2e4b7613df8b2dd22c277544c4b55f4bd08537a",
+                              "size":  62761
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+                              "sha256":  "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+                              "size":  471258
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/modmenu-11.0.4.jar",
+                              "sha256":  "a88e0d67c82b0434cbf56776c482587c275ed660f635d33f53ba485dfa30dcc3",
+                              "size":  973059
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/moonlight-1.21.1-3.3.3-fabric.jar",
+                              "sha256":  "7877def9ad571610c2f04cf4c54bd58b2cef1a5ed984536a9baeb6847399a8d2",
+                              "size":  2176286
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/moreculling-fabric-1.21.1-1.0.9.jar",
+                              "sha256":  "0c0d18cdb6a062c8d3b020a3a92a675ecfcd284be9317a30e045f3242c3a0b58",
+                              "size":  332230
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/MossyLib-1.5.0+1.21.1+fabric.jar",
+                              "sha256":  "ba736adeaa32d18608dc7a74ccefd99262709551bd8272e5283d5a6f1b500691",
+                              "size":  182096
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+                              "sha256":  "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+                              "size":  75984
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/mru-1.0.31+1.21.1-fabric.jar",
+                              "sha256":  "b92bb8251eddc121ff5b326311ebabe7bc1f18165bdf9c6816e91adba64ddb72",
+                              "size":  120076
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Necronomicon-Fabric-1.6.0+1.21.jar",
+                              "sha256":  "ca1c56e86cb1d7e0aa47e6841edcbef665aaec895e366c1fe0a980c4363f29e2",
+                              "size":  37055
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+                              "sha256":  "d7e471aae3fc221f3fc31104b996b2b6f2dd592a5a9c79da4a8ef310efbea315",
+                              "size":  216393
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/notenoughanimations-fabric-1.12.0-mc1.21.1.jar",
+                              "sha256":  "bef633ff46bc8201b15bf5da6e1834daa24681b9973563ce9cd43e617c0eac51",
+                              "size":  1927416
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/OctoLib-FABRIC-0.6.2+1.21.jar",
+                              "sha256":  "73dc2af050c46a1501421593296570ec6dcb3824927fbff9c44ac032e5548da5",
+                              "size":  543254
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/owo-lib-0.12.15.4+1.21.jar",
+                              "sha256":  "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
+                              "size":  1183559
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/particle_core-0.3.3+1.21.jar",
+                              "sha256":  "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4",
+                              "size":  147812
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/particle-rain-3.0.5.jar",
+                              "sha256":  "4cc0ff16a6782ec4630ec4145b1999e86af58db1c253f75effb75e7d2569d851",
+                              "size":  585885
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Perception-FABRIC-0.2.1+1.21.1.jar",
+                              "sha256":  "4d252c5b511ef348f5df302e2f9bd05e96b74005775a07def1815ed9a0b20835",
+                              "size":  77914
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/placeholder-api-2.4.2+1.21.jar",
+                              "sha256":  "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+                              "size":  232325
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/PresenceFootsteps-1.11.1+1.21.jar",
+                              "sha256":  "4ec7e5a700b2caa5e0bd736e243f49ed3e8ae6e6af8fd4a4e145875bc3127b90",
+                              "size":  5690812
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/reeses-sodium-options-fabric-2.2.3+mc1.21.1.jar",
+                              "sha256":  "6f5a2964656552da24e015b6f6e03d4baac8cfed919978785e94920f3fd0f568",
+                              "size":  259211
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/resourcefulconfig-fabric-1.21-3.0.11.jar",
+                              "sha256":  "8c2624ddeda09d00c42095a37281dc502c6dcaffae68a3e08c3ea57fef28425e",
+                              "size":  345396
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/resourcefullib-fabric-1.21-3.0.12.jar",
+                              "sha256":  "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5",
+                              "size":  485586
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar",
+                              "sha256":  "5db1e3d3f07947ceb893ccd823a7660f62f8f794e2bf9a5b721a3c3d32dcbc59",
+                              "size":  80827
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/ScalableLux-fabric-0.3.0-alpha.0.5-all.jar",
+                              "sha256":  "0a2fa32f128278bb660c33556a055c43b040be9f151314dd217d7ee0f8889eee",
+                              "size":  195877
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/servercore-fabric-1.5.17+1.21.1.jar",
+                              "sha256":  "9c475a693c56262246eead1c31a54513e9164ff7d34c7671203d287e4b5cee58",
+                              "size":  896875
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+                              "sha256":  "5f9235d61d8c6e226e7caf21c2ca1b900964a7c79f713d153fb1f5e76c9051c4",
+                              "size":  379091
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/skinlayers3d-fabric-1.9.2-mc1.21.1.jar",
+                              "sha256":  "f4100a8630e3f7cc49b65db0632db0f747ce0d23f13fcd53a150001240911792",
+                              "size":  869330
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/smart_particles+mc1.21.1-1.01.10.jar",
+                              "sha256":  "42380961a313ac77ce62d223b2f59b3375f5c5a3507cd033d712ea6127cef78e",
+                              "size":  50316
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/smoothgui-fabric-2.0.2+mc1.21.jar",
+                              "sha256":  "a932251d01c3645e2ad13aaf3b28722b331a3c4e61364ff3e6f1a61cbcb959e9",
+                              "size":  87032
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/smoothscroll-2.2.1-1.21.1.jar",
+                              "sha256":  "17a93c19fca463c0fe9bcc57d682a7f6bf3467ad85f230f86826ad89ecc5724a",
+                              "size":  76919
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+                              "sha256":  "176409f09b8efbd22fe6e4ccaf4e623134c8b34aef9a0c780cc52f79247be3c6",
+                              "size":  62275
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/sodium-extra-fabric-0.9.3+mc1.21.1.jar",
+                              "sha256":  "c99dfbfe2fe310aa43b322f784e3d314f574f85ba1c87dc932dbfa68f349bac1",
+                              "size":  469925
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/sodium-fabric-0.8.12+mc1.21.1 (1).jar",
+                              "sha256":  "9ad11a616d1ca759867de8a5bbafcde5ab50b68dbd674110c7b90aeea251b793",
+                              "size":  1573180
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/sound-physics-remastered-fabric-1.21.1-1.5.1.jar",
+                              "sha256":  "8884ded0f53f97a6cb2fca9ef035947af8c3376a406e0bdaa8309bfe87801799",
+                              "size":  205671
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/sounds-2.4.12+1.21.1+fabric.jar",
+                              "sha256":  "f1917e9757061c7de04c2f417e0767870662991cfd05d5441b017007b1f8d4d4",
+                              "size":  8772270
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/status-effect-bars-1.0.6.jar",
+                              "sha256":  "92f3c38dcc2ecb8a6407d3a8bf91062f8d44c0483b7a35b108da80a9be1507c1",
+                              "size":  42373
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/Structory_1.21.x_v1.3.12.jar",
+                              "sha256":  "2bf47c257b031b50f3fe6aaaba6a30d9e30a0a0ea8bbce63e2a85dee1f1644b1",
+                              "size":  1260796
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/SubtleEffects-fabric-1.21.1-1.14.3.jar",
+                              "sha256":  "907adf2f5641e5221705a8a5113b63c12d4689bfb9fe41e670338eb60a966dd9",
+                              "size":  3301460
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/t_and_t-neoforge-fabric-1.13.7+1.21.1.jar",
+                              "sha256":  "925d61a8cee8ca013bac15cda2fcfbdf647eb1cde50c414c18298ea3a627c640",
+                              "size":  3641681
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/tectonic-3.0.18-fabric-1.21.1.jar",
+                              "sha256":  "7e3ade99ab334e02ee44ced47b5d1b841b5b7f793ca582cc66a2fab59058cb86",
+                              "size":  316495
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/things-0.4.2+1.21.jar",
+                              "sha256":  "27aa08556ced77becfbd6b75dec6b0697cfbf2c62ab4a9b2f1e2281fbf7e7e30",
+                              "size":  502635
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/threadtweak-fabric-0.1.5+mc1.21.1.jar",
+                              "sha256":  "d5c0b0f5014b2ab729b820ad17acab7ce7f51b6dd72a5655839b31f6a2394682",
+                              "size":  144270
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/travelersbackpack-fabric-1.21.1-10.1.38.jar",
+                              "sha256":  "ae55ce7643901f0bdda796030b3b356c526fe3f5f33cb83235ae07e8042e5f3f",
+                              "size":  1504618
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/trinkets-3.10.0.jar",
+                              "sha256":  "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f",
+                              "size":  272944
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/variantsandventures-fabric-1.0.19+mc1.21.1.jar",
+                              "sha256":  "7a4451de7919193c8788efa019b28d6e5e8ed7b267bbda4b36089bf6af2046f5",
+                              "size":  2020233
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/wakes-0.4.1+1.21.1.jar",
+                              "sha256":  "2ba269063a5655eb8b32909c0ea6d486f61afcae202aa236fe3a6fefc57d43f9",
+                              "size":  268435
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/waystones-fabric-1.21.1-21.1.35.jar",
+                              "sha256":  "eb12143c6549d10bb39da867858708142c9a6867db2aeeda6c5a4a3eb4c2718e",
+                              "size":  1186038
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/wilderflowers-1.0.4+1.21.1-fabric.jar",
+                              "sha256":  "aa310bf1c2201bde3138098cd8362b8cdd1b3d6031afde691985d4d47f3ceabe",
+                              "size":  3096151
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/windchimes-1.3.7-1.21.1.jar",
+                              "sha256":  "edbbdea5c0e3c2ecc53abd983ed9ac54642bc049088fc48ef2681ad928f9ef33",
+                              "size":  1307237
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/wwoo-fabric-2.6.7.jar",
+                              "sha256":  "854dd15ca95bde9734b78c71ec3a05a0ef830e2e80248544589b949def26bea3",
+                              "size":  5764544
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+                              "sha256":  "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+                              "size":  1131265
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsApi-1.21.1-Fabric-5.1.6.jar",
+                              "sha256":  "36fb903a1ebcf1511745be2da9e5144f1d2465bff7a5c17beffd347399acd1ba",
+                              "size":  1257492
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+                              "sha256":  "69fe7d93afa1803d7658df3f861213f8255f68d4e976d66ddce66fba08d120bc",
+                              "size":  909660
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar",
+                              "sha256":  "8b6ac004345da935b5b9bcb70624f4a3197411f9420d6459a302524f8dea42dc",
+                              "size":  923910
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+                              "sha256":  "27949f5bae0afeff457711a5b42482be301b76bc8b1136f1120f848489bb5fa6",
+                              "size":  615927
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+                              "sha256":  "77a258e499559f1190c872277f8eecf202dd4ef0681674dce941003fa4367f78",
+                              "size":  736418
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar",
+                              "sha256":  "1cb412c83aa0e8273d29a1122c5799eb15a48acc8f0b770efe451c516647f5f8",
+                              "size":  587855
+                          }
+                      ]
 }
