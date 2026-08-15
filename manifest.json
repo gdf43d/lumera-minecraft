@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "packId": "lumera",
+  "name": "Lumera",
+  "latestVersion": "1.0.0",
+  "installFolderName": "Lumera",
+  "launchExecutable": "Minecraft/LL.exe",
+  "gameDirectory": "Minecraft/game",
+  "fullPackage": {
+    "version": "1.0.0",
+    "url": "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-full-1.0.0.zip",
+    "sha256": "0bb749e12dc2786ef94f392d33e8bf9bda4ffb77b9120a13e2c693bcd396aed8"
+  },
+  "updates": [],
+  "preserve": [
+    "Minecraft/tl.properties",
+    "Minecraft/game/options.txt",
+    "Minecraft/game/servers.dat",
+    "Minecraft/game/saves",
+    "Minecraft/game/screenshots",
+    "Minecraft/game/logs",
+    "Minecraft/game/crash-reports"
+  ]
+}
