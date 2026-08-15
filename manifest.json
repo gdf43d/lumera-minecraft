@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "packId":  "lumera",
     "name":  "Lumera",
-    "latestVersion":  "1.0.1",
+    "latestVersion":  "1.0.0",
     "installFolderName":  "Lumera",
     "launchExecutable":  "Minecraft/LL.exe",
     "gameDirectory":  "Minecraft/game",
@@ -21,19 +21,12 @@
                      "Minecraft/game/crash-reports"
                  ],
     "updates":  [
-                    {
-                        "from":  "1.0.0",
-                        "to":  "1.0.1",
-                        "version":  "1.0.1",
-                        "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.1/Lumera-update-1.0.0-to-1.0.1.zip",
-                        "sha256":  "1f0a55ad633c14992b0f315edd70ade3bea92c9e1ecfa327d100f748ec11fb6f"
-                    }
                 ],
-    "repairPackage":  {
-                          "version":  "1.0.1",
-                          "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.1/Lumera-repair-1.0.1.zip",
-                          "sha256":  "047a7b92a78b27ce3159cf6ad02702036983da52f5ae521f1781dfba50c27cd6"
-                      },
+"repairPackage": {
+  "version": "1.0.0",
+  "url": "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-repair-1.0.1.zip",
+  "sha256": "047a7b92a78b27ce3159cf6ad02702036983da52f5ae521f1781dfba50c27cd6"
+},
     "requiredFiles":  [
                           {
                               "path":  "Minecraft/game/mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
