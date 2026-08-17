@@ -21,12 +21,13 @@
                      "Minecraft/game/crash-reports"
                  ],
     "updates":  [
+
                 ],
-"repairPackage": {
-  "version": "1.0.0",
-  "url": "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-repair-1.0.1.zip",
-  "sha256": "047a7b92a78b27ce3159cf6ad02702036983da52f5ae521f1781dfba50c27cd6"
-},
+    "repairPackage":  {
+                          "version":  "1.0.0",
+                          "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-repair-1.0.0.zip",
+                          "sha256":  "8e61fd9fc70099d9fa27b971e61048044665bb46455e63d89d39e82f77f41547"
+                      },
     "requiredFiles":  [
                           {
                               "path":  "Minecraft/game/mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
@@ -149,6 +150,16 @@
                               "size":  1157166
                           },
                           {
+                              "path":  "Minecraft/game/mods/collective-1.21.1-8.39.jar",
+                              "sha256":  "ae59b63790c3097fb01e7801c21f3e7feed13b151c2ad993895196c74381a8fe",
+                              "size":  1061931
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/constantmusic-fabric-1.0.6+mc1.21.1.jar",
+                              "sha256":  "8db71d05eedf5498ea79d2e52343ef4f6fb6616a0951f7f6428c8e25295332c0",
+                              "size":  797247
+                          },
+                          {
                               "path":  "Minecraft/game/mods/continuity-3.0.0+1.21.jar",
                               "sha256":  "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
                               "size":  1014044
@@ -252,6 +263,11 @@
                               "path":  "Minecraft/game/mods/ferritecore-7.0.3-fabric.jar",
                               "sha256":  "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
                               "size":  123450
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/footprintparticle-0.5.4b-mc1.21(.1).jar",
+                              "sha256":  "698871e0c2d96d0d4a2a6719909f4da3b30185ff43fd2fd43c1f30220e8357b6",
+                              "size":  40961
                           },
                           {
                               "path":  "Minecraft/game/mods/friendsandfoes-fabric-4.0.27+mc1.21.1.jar",
@@ -389,6 +405,11 @@
                               "size":  58781
                           },
                           {
+                              "path":  "Minecraft/game/mods/minecraft-cursor-fabric-3.11.3+1.21.1.jar",
+                              "sha256":  "cf2e26a1bfe7957872e549069fca322b9e6f277c93ab3d78dc4163e18a4a166d",
+                              "size":  295354
+                          },
+                          {
                               "path":  "Minecraft/game/mods/modelfix-1.21-1.6-fabric.jar",
                               "sha256":  "53a0701f3583e2b794825858d2e4b7613df8b2dd22c277544c4b55f4bd08537a",
                               "size":  62761
@@ -484,6 +505,11 @@
                               "size":  259211
                           },
                           {
+                              "path":  "Minecraft/game/mods/reinforced-chests-3.1.1+1.21.1.jar",
+                              "sha256":  "ebfea2a4e256425492ae4c8f4a195a1241bdb68a6c99ca02cda040915b0898a6",
+                              "size":  1162961
+                          },
+                          {
                               "path":  "Minecraft/game/mods/resourcefulconfig-fabric-1.21-3.0.11.jar",
                               "sha256":  "8c2624ddeda09d00c42095a37281dc502c6dcaffae68a3e08c3ea57fef28425e",
                               "size":  345396
@@ -497,6 +523,11 @@
                               "path":  "Minecraft/game/mods/ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar",
                               "sha256":  "5db1e3d3f07947ceb893ccd823a7660f62f8f794e2bf9a5b721a3c3d32dcbc59",
                               "size":  80827
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/rocks-1.9.3+1.21.1.jar",
+                              "sha256":  "f1a658a017b7f9fdf53b2ed5c66e2318583a499024e6ddafa51d2bd18ddb259c",
+                              "size":  307992
                           },
                           {
                               "path":  "Minecraft/game/mods/ScalableLux-fabric-0.3.0-alpha.0.5-all.jar",
@@ -557,6 +588,11 @@
                               "path":  "Minecraft/game/mods/sounds-2.4.12+1.21.1+fabric.jar",
                               "sha256":  "f1917e9757061c7de04c2f417e0767870662991cfd05d5441b017007b1f8d4d4",
                               "size":  8772270
+                          },
+                          {
+                              "path":  "Minecraft/game/mods/stackrefill-1.21.1-4.9.jar",
+                              "sha256":  "df72648ab19d97aa8646d768b0da1f07b3313d1d0478b2792a597ffa973b7b04",
+                              "size":  46964
                           },
                           {
                               "path":  "Minecraft/game/mods/status-effect-bars-1.0.6.jar",
