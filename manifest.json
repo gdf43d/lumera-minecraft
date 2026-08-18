@@ -9,7 +9,7 @@
     "fullPackage":  {
                         "version":  "1.0.0",
                         "url":  "https://github.com/gdf43d/lumera-minecraft/releases/download/v1.0.0/Lumera-full-1.0.0.zip",
-                        "sha256":  "0bb749e12dc2786ef94f392d33e8bf9bda4ffb77b9120a13e2c693bcd396aed8"
+                        "sha256":  "505b9bf221d0548e5d0e7ab3938a305578a7c77d7a98db18866598d350558d20"
                     },
     "preserve":  [
                      "Minecraft/tl.properties",
